@@ -1,6 +1,6 @@
 {
- "last_processed": "2026-12-15",
- "last_vix": 25.4,
+ "last_processed": "2026-12-16",
+ "last_vix": 23.77,
  "source": "CBOE",
  "sent": [
   "buy:2026-11-23",
@@ -9,8 +9,8 @@
   "sell:2026-11-30"
  ],
  "used_vix": {
-  "date": "2026-12-15",
-  "value": 25.4,
+  "date": "2026-12-16",
+  "value": 23.77,
   "src": "CBOE"
  }
 }
